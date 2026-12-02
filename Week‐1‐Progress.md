@@ -1,0 +1,1 @@
+Week 1: Created GitHub & Docker Hub accounts, repository, branches, and initial project structure.
